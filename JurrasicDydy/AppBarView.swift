@@ -9,7 +9,12 @@ import SwiftUI
 
 struct AppBarView: View {
     var body: some View {
-        Text(/*@START_MENU_TOKEN@*/"Hello, World!"/*@END_MENU_TOKEN@*/)
+        VStack {
+            Text("Jurassic Dydy!")
+                .font(.custom("Jurassic ParK", size: 75))
+                .foregroundStyle(.red)
+                .shadow(color: .yellow, radius: 1, x: 3, y: 3)
+        }.padding()
     }
 }
 

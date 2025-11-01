@@ -8,11 +8,28 @@
 import SwiftUI
 
 struct PlayButtonView: View {
+    
+    var max: Int
+    @Binding var sprite: Int
+    
     var body: some View {
-        Text(/*@START_MENU_TOKEN@*/"Hello, World!"/*@END_MENU_TOKEN@*/)
+        Button("Animer", systemImage: "play.fill") {
+            updateSprite()
+        }
+        .buttonStyle(.borderedProminent)
+        .font(.custom("Jurassic Park", size: 40))
+        .tint(.yellow)
+    }
+    
+    func updateSprite() {
+        if sprite < max {
+            sprite += 1
+        } else {
+            sprite = 1
+        }
     }
 }
 
 #Preview {
-    PlayButtonView()
+    PlayButtonView(max: 8, sprite: .constant(2))
 }

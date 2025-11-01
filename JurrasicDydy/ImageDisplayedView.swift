@@ -8,11 +8,17 @@
 import SwiftUI
 
 struct ImageDisplayedView: View {
+    
+    var string: String
+    
     var body: some View {
-        Text(/*@START_MENU_TOKEN@*/"Hello, World!"/*@END_MENU_TOKEN@*/)
+        Image(string)
+            .resizable()
+            .aspectRatio(contentMode: .fit)
+            .frame(height: 250)
     }
 }
 
 #Preview {
-    ImageDisplayedView()
+    ImageDisplayedView(string: "Jump (3)")
 }
